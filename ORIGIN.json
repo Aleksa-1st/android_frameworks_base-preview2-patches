@@ -1,0 +1,16 @@
+{
+  "project": "frameworks/base",
+  "upstream": "https://github.com/LineageOS/android_frameworks_base.git",
+  "upstream_commit": "3676eb651a39b95dda31807c3af644fedc9fe7ce",
+  "preview2_source_tree": "2b7998e5b7716b49e2c28c7fd2a4f71a5e408fe8",
+  "patch_sha256": "2b2287f1446e9d329c3afee1643b2f3da0d46384d1716418d1a85a8c6ffadaf6",
+  "source_bundle_series": [
+    "patches/checkout/frameworks__base.patch",
+    "patches/release/gtelwifi-fsync-native-library-install.patch"
+  ],
+  "prepared_import_commits": [
+    "07826aef23001b669b8bce5d144fc0ddf5134a99",
+    "78d885906cced694ac04e48799b4c2e1660e89dc"
+  ],
+  "patch_attribution": "AOSP, LineageOS, and the SM-T560 Preview 2 port contributors"
+}
